@@ -12,22 +12,17 @@ My research focuses on Computer Vision, alongside Efficient and Faithful Vision-
 
 ---
 
-# 🎯 Current Goals
-
-* Publish **at least 1 conference paper** by the end of sophomore year
-* Publish **at least 2 conference papers** before graduate
-
----
-
 # 🚀 Future Plan
 
 * Study Master/PhD abroad with fully-funded scholarship
+* Try a lot of AI competitions
 
 ---
 
 # 🧑‍💼 Other Activities
 
-* **Head of AI & DS Team**, GDG on Campus – HCMUS (10/2025 – present)
+* Event Collaborator, GStar Summit 2026 (28 - 29/05/2026)
+* Head of AI & DS Team, GDG on Campus – HCMUS (10/2025 – present)
 * Undergraduate Student, VNUHCM – University of Science (10/2024 – present)
 
 ---
