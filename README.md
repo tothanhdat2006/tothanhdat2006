@@ -21,6 +21,7 @@ My research focuses on Computer Vision, alongside Efficient and Faithful Vision-
 
 # 🧑‍💼 Other Activities
 
+* Chapter Vice-Lead, GDG on Campus – HCMUS (08/2025 – present)
 * Event Collaborator, GStar Summit 2026 (28 - 29/05/2026)
 * Head of AI & DS Team, GDG on Campus – HCMUS (10/2025 – present)
 * Undergraduate Student, VNUHCM – University of Science (10/2024 – present)
