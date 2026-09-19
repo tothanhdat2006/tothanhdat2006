@@ -1,7 +1,7 @@
 # 👨‍💻 About Me
 
 My fullname is Tô Thành Đạt (Datto), and I am an undergraduate student (Somophore year) at VNUHCM – University of Science.
-My research focuses on Computer Vision, alongside Efficient and Faithful Vision-Language Models (VLMs) and Multimodal Large Language Models (MLLMs).
+My major is Computer Vision. My research focuses on (1) Efficient and Faithful Multimodal Large Language Models (MLLMs) and (2) Visual Search
 
 ---
 
