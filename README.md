@@ -4,8 +4,10 @@ Hi, I am Datto, and I am 3rd undergraduate at VNUHCM – University of Science.
 My major is Computer Vision. My research focuses on Multimodal Large Language Models (MLLMs).
 
 # 📄 Publications
+
 Conference:
 - ...
+
 Workshop:
 - First author, CVPR Workshop 2026: Bridging the Training-Deployment Gap: Gated Encoding and Multi-Scale Refinement for Efficient Quantization-Aware Image Enhancement
 - Co-first author, ICCV Workshop 2025: STER-VLM: Spatio-Temporal With Enhanced Reference Vision-Language Models
